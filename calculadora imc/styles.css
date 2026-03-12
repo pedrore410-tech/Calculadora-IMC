@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(37, 37, 37);
+}   
+
+.calculadora {
+    padding: 70px;
+    text-align: center;
+    border: none;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: rgb(61, 61, 61);
+    transition: all 0.5s;
+}
+
+.calculadora h1 {
+    margin-bottom: 40px;
+    font-weight: lighter;
+    color: rgb(218, 218, 218);
+}
+
+span {
+    color: rgb(99, 209, 99);
+}
+
+.calculadora-form {
+    display: grid;
+    gap: 20px;
+}
+
+.calculadora-form p {
+    font-size: 25px;
+    color: rgb(126, 202, 126);
+}
+
+.calculadora-form h2 {
+    font-size: 20px;
+    color: rgb(218, 218, 218);
+}
+
+input {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+
+    border: solid 0.5px;
+    border-color: rgb(46, 46, 46);
+    border-radius: 10px;
+
+    color: rgb(218, 218, 218) ;
+    background-color: rgb(46, 46, 46);
+    transition: all 0.5s;
+}
+
+button {
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+
+    border: solid 0.5px;
+    border-color: rgb(24, 24, 24);
+    border-radius: 10px;
+
+    background: radial-gradient(circle,rgba(24, 24, 24, 1) 0%, rgb(48, 48, 48) 100%);
+    color: rgb(218, 218, 218);
+    transition: all 0.5s;
+}
+
+input:hover {
+    border-color: rgb(99, 209, 99);
+}
+
+button:hover {
+    color: rgb(255, 255, 255);
+    border-color: rgb(99, 209, 99);
+    background: rgb(99, 209, 99);
+    cursor: pointer;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
